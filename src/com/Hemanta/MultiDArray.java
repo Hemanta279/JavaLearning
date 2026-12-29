@@ -10,6 +10,7 @@ public class MultiDArray {
                 {6,7,8,9}
         };
         */
+        /*
         Scanner in = new Scanner(System.in);
         int[][] arr = new int[3][3];
         System.out.println(arr.length);
@@ -19,5 +20,8 @@ public class MultiDArray {
                 arr[row][col] = in.nextInt();
             }
         }
+
+         */
+
     }
 }
